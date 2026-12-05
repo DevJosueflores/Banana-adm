@@ -1,0 +1,33 @@
+# Banana ADM
+
+Painel administrativo de gestão financeira — clientes, entradas e saídas, quem deve, quem não pagou e quem já pagou.
+
+## Como abrir
+
+Abra `index.html` no navegador, ou publique o repositório no GitHub Pages.
+
+O painel é uma página única (`index.html` / `banana-adm.html`). Não precisa de servidor nem de instalação.
+
+## GitHub Pages
+
+1. No repositório, vá em **Settings → Pages**.
+2. Em **Build and deployment → Source**, escolha **Deploy from a branch**.
+3. Branch: `main`, pasta: `/ (root)`.
+4. Salve. O site fica em `https://DevJosueflores.github.io/Banana-adm/`.
+
+## Domínio próprio (provisório ou definitivo)
+
+1. Em **Settings → Pages → Custom domain**, digite o seu domínio e salve.
+2. No provedor do domínio, crie os registros DNS indicados pelo GitHub Pages (geralmente 4 registros `A` e/ou um `CNAME` para `DevJosueflores.github.io`).
+3. Aguarde a propagação do DNS e a emissão do certificado HTTPS pelo GitHub.
+
+## Conta de demonstração
+
+- E-mail: `demo@bananaadm.com`
+- Senha: `banana123`
+
+Qualquer visitante pode criar a própria conta com nome, e-mail e senha, fazer login e recuperar a senha por código de 6 dígitos.
+
+## Importante
+
+Nesta versão pública, os dados ficam apenas na sessão do navegador de cada visitante. Não persistem ao fechar a página nem sincronizam entre aparelhos, e o código de recuperação aparece na própria tela, não vai por e-mail. Um banco central compartilhado precisaria da versão com servidor.

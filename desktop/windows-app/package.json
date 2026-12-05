@@ -1,0 +1,32 @@
+{
+  "build": {
+    "appId": "com.bananaadm.app",
+    "files": [
+      "main.js",
+      "app/**/*"
+    ],
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "oneClick": false,
+      "shortcutName": "Banana ADM"
+    },
+    "productName": "Banana ADM",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "description": "Banana ADM \u2014 painel de gest\u00e3o financeira para Windows",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "main": "main.js",
+  "name": "banana-adm",
+  "scripts": {
+    "dist": "electron-builder --win nsis",
+    "start": "electron ."
+  },
+  "version": "1.0.0"
+}

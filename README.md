@@ -29,6 +29,16 @@
 | 📊 Totais automáticos | Saldo, entradas, saídas e a receber atualizando sozinhos |
 | 📈 Relatórios | Movimentação dos últimos 30 dias |
 
+## 📱 Versão mobile
+
+A versão mobile do Banana ADM está na pasta [`mobile/`](mobile/index.html), com navegação inferior, botão “+” e folhas inferiores, pensada pro celular.
+
+- Abrir no navegador: [`mobile/index.html`](mobile/index.html)
+- No GitHub Pages: `https://DevJosueflores.github.io/Banana-adm/mobile/`
+- Mesma conta de demonstração: `demo@bananaadm.com` / `banana123`
+
+A página inicial da versão mobile já mostra uma prévia do painel, com os valores da conta demo.
+
 ## 🚀 Como abrir
 
 Abra `index.html` no navegador, ou publique o repositório no GitHub Pages.

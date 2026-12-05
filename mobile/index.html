@@ -161,21 +161,6 @@ button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44
 .step h3{font-size:1rem;font-weight:700;margin-bottom:3px}
 .step p{color:var(--ink-2);font-size:.92rem;line-height:1.5}
 
-/* repo card */
-.repo{background:#141414;border-radius:var(--r-lg);padding:22px 18px;color:#EDEDE8;box-shadow:var(--shadow-lg)}
-.repo-head{display:flex;align-items:center;gap:11px;margin-bottom:6px}
-.repo-head .ric{width:42px;height:42px;border-radius:12px;background:#232323;display:flex;align-items:center;justify-content:center}
-.repo-head .ric svg{width:23px;height:23px;fill:#fff}
-.repo-head b{font-family:"Poppins";font-size:1.05rem;display:block;line-height:1.2}
-.repo-head span{font-size:.78rem;color:#a3a3a3;font-weight:600}
-.repo p{color:#bdbdbd;font-size:.9rem;line-height:1.55;margin:10px 0 16px}
-.tree{font-family:"JetBrains Mono",monospace;font-size:.76rem;line-height:1.8;background:#1d1d1d;border:1px solid #2c2c2c;border-radius:14px;padding:14px 16px;white-space:pre-wrap;word-break:break-word}
-.tree .d{color:var(--yellow-2);font-weight:700}
-.tree .c{color:#8a8a8a}
-.repo-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.repo-tags span{background:#232323;border:1px solid #333;border-radius:99px;padding:7px 13px;font-size:.76rem;font-weight:700;color:#EDEDE8;display:inline-flex;align-items:center;min-height:32px}
-.repo-tags span i{width:8px;height:8px;border-radius:50%;margin-right:7px;display:block}
-
 /* plans */
 .plan{border:2px solid var(--line);border-radius:var(--r-lg);padding:22px 20px;margin-bottom:14px;background:#fff}
 .plan.featured{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -297,26 +282,6 @@ button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44
     <button class="btn btn-yellow btn-block" data-go="register">Criar minha conta grátis</button>
   </section>
 
-  <section class="block" id="repositorio">
-    <div class="sec-head">
-      <h2>Repositório <span class="y">organizado</span>, pronto pra abrir</h2>
-      <p>Cada tela foi criada do início ao fim, com CSS e JavaScript completos: página inicial, criar conta, entrar, recuperar senha, dashboard, clientes, financeiro, relatórios, configurações e suporte. O <b>index.html</b> abre a aplicação direto na página inicial — é ele que o GitHub Pages e o domínio carregam primeiro.</p>
-    </div>
-    <div class="repo">
-      <div class="repo-head">
-        <span class="ric"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-        <span><b>Banana-adm · mobile</b><span>DevJosueflores / Banana-adm</span></span>
-      </div>
-      <p>Estrutura da versão mobile no repositório: um arquivo para cada tela, com a prévia aparecendo para quem visitar.</p>
-      <div class="tree"><span class="d">banana-adm-mobile/</span><br />├── <span class="d">index.html</span> <span class="c">— abre o app</span><br />├── inicio.html <span class="c">— página inicial</span><br />├── criar-conta.html<br />├── entrar.html<br />├── recuperar-senha.html<br />├── dashboard.html<br />├── clientes.html<br />├── financeiro.html<br />├── relatorios.html<br />├── configuracoes.html<br />├── suporte.html<br />├── <span class="d">css/</span>estilos.css <span class="c">— CSS completo</span><br />├── <span class="d">js/</span>app.js <span class="c">— JavaScript completo</span><br />├── <span class="d">README.md</span> <span class="c">— Pages e domínio</span><br />└── <span class="d">assets/</span><br />    ├── mascote.webp<br />    ├── preview-mobile.jpg<br />    └── preview-painel.jpg</div>
-      <div class="repo-tags">
-        <span><i style="background:#FFC800"></i>HTML · estrutura e telas</span>
-        <span><i style="background:#38BDF8"></i>CSS · visual mobile-first</span>
-        <span><i style="background:#F7DF1E"></i>JavaScript · contas e cálculos</span>
-      </div>
-    </div>
-  </section>
-
   <section class="block" id="planos">
     <div class="sec-head">
       <h2>Um painel para cada <span class="y">momento do seu negócio</span></h2>
@@ -378,7 +343,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44
     </a>
     <p>Gestão financeira simples para autônomos e pequenos negócios: clientes, cobranças, entradas e saídas em um painel só — agora também no celular.</p>
     <nav aria-label="Rodapé">
-      <a href="#inicio">Início</a><a href="#recursos">Recursos</a><a href="#repositorio">Repositório</a><a href="#planos">Planos</a><a href="#contato">Contato</a>
+      <a href="#inicio">Início</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#contato">Contato</a>
     </nav>
   </footer>
 </div>

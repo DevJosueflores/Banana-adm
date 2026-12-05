@@ -36,6 +36,7 @@ A versão mobile do Banana ADM está na pasta [`mobile/`](mobile/index.html), co
 - Abrir no navegador: [`mobile/index.html`](mobile/index.html)
 - No GitHub Pages: `https://DevJosueflores.github.io/Banana-adm/mobile/`
 - Mesma conta de demonstração: `demo@bananaadm.com` / `banana123`
+- Estrutura separada por pastas: `mobile/css/style.css`, `mobile/js/app.js` e `mobile/index.html` — veja [`mobile/README.md`](mobile/README.md)
 
 A página inicial da versão mobile já mostra uma prévia do painel, com os valores da conta demo.
 

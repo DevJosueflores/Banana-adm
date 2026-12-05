@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Banana ADM
+Comment=Painel de gestão financeira — clientes, entradas e saídas
+Exec=xdg-open $HOME/.local/share/banana-adm/index.html
+Icon=utilities-terminal
+Terminal=false
+Categories=Office;Finance;

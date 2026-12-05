@@ -22,6 +22,13 @@ Abra `index.html` no navegador, ou publique pelo GitHub Pages:
 
 `https://DevJosueflores.github.io/Banana-adm/mobile/`
 
+## 📱 iPhone e Android — a mesma versão
+
+É a mesma versão mobile para iPhone e Android, não são dois aplicativos diferentes. O painel é web e responsivo, e se adapta aos dois.
+
+- **iPhone (iOS):** abra no Safari → Compartilhar → **Adicionar à Tela de Início**.
+- **Android:** abra no Chrome → menu → **Adicionar à tela inicial** / **Instalar app**.
+
 ## Conta de demonstração
 
 - E-mail: `demo@bananaadm.com`

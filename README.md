@@ -37,6 +37,11 @@ A versão mobile do Banana ADM está na pasta [`mobile/`](mobile/index.html), co
 - No GitHub Pages: `https://DevJosueflores.github.io/Banana-adm/mobile/`
 - Mesma conta de demonstração: `demo@bananaadm.com` / `banana123`
 - Estrutura separada por pastas: `mobile/css/style.css`, `mobile/js/app.js` e `mobile/index.html` — veja [`mobile/README.md`](mobile/README.md)
+- **iPhone e Android:** é a mesma versão mobile para os dois. No iPhone, abra no Safari → Compartilhar → Adicionar à Tela de Início. No Android, abra no Chrome → menu → Adicionar à tela inicial.
+
+## 💻 Baixar e instalar no computador
+
+Veja a pasta [`desktop/`](desktop/README.md): instalador para **Windows** (`install-windows.ps1`, cria atalho na Área de Trabalho) e instalador para **Linux via terminal** (`bash install-linux.sh`, cria atalho no menu do sistema).
 
 A página inicial da versão mobile já mostra uma prévia do painel, com os valores da conta demo.
 
